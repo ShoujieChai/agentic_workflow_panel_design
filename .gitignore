@@ -47,6 +47,17 @@ venv.bak/
 !cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/
 !cbioportal_bladder_data/blca_cornell_2016/
 !cbioportal_bladder_data/utuc_msk_2019/
+# Allow CSV/TSV files in the selected cohorts
+!cbioportal_bladder_data/blca_tcga/*.csv
+!cbioportal_bladder_data/bladder_msk_2023/*.csv
+!cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/*.csv
+!cbioportal_bladder_data/blca_cornell_2016/*.csv
+!cbioportal_bladder_data/utuc_msk_2019/*.csv
+!cbioportal_bladder_data/blca_tcga/*.tsv
+!cbioportal_bladder_data/bladder_msk_2023/*.tsv
+!cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/*.tsv
+!cbioportal_bladder_data/blca_cornell_2016/*.tsv
+!cbioportal_bladder_data/utuc_msk_2019/*.tsv
 # Exclude all other CSV/TSV files
 *.csv
 *.tsv
