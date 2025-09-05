@@ -1,0 +1,45 @@
+{
+  "study_id": "bladder_msk_2023",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "DISCRETE",
+      "name": "Copy Number Alterations",
+      "description": "Copy number alterations from targeted sequencing via MK-IMPACT on Illumina HiSeq sequencers.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "bladder_msk_2023_gistic",
+      "studyId": "bladder_msk_2023"
+    },
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "Mutation data from targeted sequencing of 526 bladder tumors and their matched normals via MSK-IMPACT.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "bladder_msk_2023_mutations",
+      "studyId": "bladder_msk_2023"
+    },
+    {
+      "molecularAlterationType": "STRUCTURAL_VARIANT",
+      "datatype": "SV",
+      "name": "Structural Variants",
+      "description": "Structural Variants",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "bladder_msk_2023_structural_variants",
+      "studyId": "bladder_msk_2023"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "Mutation data from targeted sequencing of 526 bladder tumors and their matched normals via MSK-IMPACT.",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "bladder_msk_2023_mutations",
+    "studyId": "bladder_msk_2023"
+  }
+}

@@ -41,6 +41,13 @@ venv.bak/
 .ipynb_checkpoints
 
 # Data files - exclude large datasets to avoid GitHub push issues
+# Allow specific representative cohorts (5 selected cohorts ~60MB total)
+!cbioportal_bladder_data/blca_tcga/
+!cbioportal_bladder_data/bladder_msk_2023/
+!cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/
+!cbioportal_bladder_data/blca_cornell_2016/
+!cbioportal_bladder_data/utuc_msk_2019/
+# Exclude all other CSV/TSV files
 *.csv
 *.tsv
 # Keep JSON files for configuration

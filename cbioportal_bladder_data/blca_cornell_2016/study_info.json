@@ -1,0 +1,45 @@
+{
+  "study_id": "blca_cornell_2016",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "DISCRETE",
+      "name": "Copy Number Alterations",
+      "description": "Copy number alterations",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_cornell_2016_cna",
+      "studyId": "blca_cornell_2016"
+    },
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "LOG2-VALUE",
+      "name": "Log2 copy-number values",
+      "description": "Log2 copy-number values for each gene adjusted by ploidy and purity with CLONET.",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_cornell_2016_log2CNA",
+      "studyId": "blca_cornell_2016"
+    },
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "Whole exome sequencing of 72 samples (with 32 matched normals) in Urothelial Carcinoma.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_cornell_2016_mutations",
+      "studyId": "blca_cornell_2016"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "Whole exome sequencing of 72 samples (with 32 matched normals) in Urothelial Carcinoma.",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "blca_cornell_2016_mutations",
+    "studyId": "blca_cornell_2016"
+  }
+}
