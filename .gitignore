@@ -40,9 +40,10 @@ venv.bak/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Data files (optional - uncomment if you want to exclude large data files)
-# *.csv
-# *.tsv
+# Data files - exclude large datasets to avoid GitHub push issues
+*.csv
+*.tsv
+# Keep JSON files for configuration
 # *.json
 # *.xlsx
 # *.bed
