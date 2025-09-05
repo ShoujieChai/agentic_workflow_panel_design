@@ -1,0 +1,11 @@
+{
+  "study_id": "blca_dfarber_mskcc_2014",
+  "status": "completed",
+  "mutations": 11916,
+  "clinical_records": 150,
+  "files": {
+    "mutations": "cbioportal_bladder_data/blca_dfarber_mskcc_2014/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/blca_dfarber_mskcc_2014/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/blca_dfarber_mskcc_2014/study_info.json"
+  }
+}

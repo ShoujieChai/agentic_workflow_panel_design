@@ -1,0 +1,45 @@
+{
+  "study_id": "utuc_cornell_baylor_mdacc_2019",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations called from Research Pipeline",
+      "description": "Non synonymous mutations from whole exome sequencing",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "utuc_cornell_baylor_mdacc_2019_mutations",
+      "studyId": "utuc_cornell_baylor_mdacc_2019"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "CONTINUOUS",
+      "name": "mRNA expression (RNA Seq RPKM)",
+      "description": "Expression levels RPKM",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "utuc_cornell_baylor_mdacc_2019_rna_seq_mrna",
+      "studyId": "utuc_cornell_baylor_mdacc_2019"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "Z-SCORE",
+      "name": "mRNA expression z-scores relative to all samples (log RNA Seq RPKM)",
+      "description": "Log-transformed mRNA z-Scores compared to the expression distribution of all samples (RNA-Seq RPKM).",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "utuc_cornell_baylor_mdacc_2019_rna_seq_mrna_median_all_sample_Zscores",
+      "studyId": "utuc_cornell_baylor_mdacc_2019"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations called from Research Pipeline",
+    "description": "Non synonymous mutations from whole exome sequencing",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "utuc_cornell_baylor_mdacc_2019_mutations",
+    "studyId": "utuc_cornell_baylor_mdacc_2019"
+  }
+}

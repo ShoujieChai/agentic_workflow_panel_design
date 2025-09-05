@@ -1,0 +1,65 @@
+{
+  "study_id": "blca_mskcc_solit_2012",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "Mutation status of AKT1, AKT3, BRAF, CDKN2A, FGFR3, KRAS, PIK3CA, PIK3R1, PTEN, RB1, TP53, and TSC1 in 97 samples.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2012_mutations",
+      "studyId": "blca_mskcc_solit_2012"
+    },
+    {
+      "molecularAlterationType": "METHYLATION",
+      "datatype": "CONTINUOUS",
+      "name": "Methylation (HM27)",
+      "description": "Methylation beta-values (Infinium HumanMethylation27 platform). For genes with multiple methylation probes, the probe most negatively correlated with expression is used.",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2012_methylation_hm27",
+      "studyId": "blca_mskcc_solit_2012"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "CONTINUOUS",
+      "name": "mRNA expression",
+      "description": "mRNA expression values on 60 samples (Illumina microarrays)",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2012_mrna",
+      "studyId": "blca_mskcc_solit_2012"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "Z-SCORE",
+      "name": "mRNA expression z-scores relative to diploid samples (Illumina)",
+      "description": "mRNA expression z-scores on 60 samples (Illumina microarrays) compared to the expression distribution of each gene tumors that are diploid for this gene.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2012_mrna_median_Zscores",
+      "studyId": "blca_mskcc_solit_2012"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "Z-SCORE",
+      "name": "mRNA expression z-scores relative to all samples (log microarray)",
+      "description": "Log-transformed mRNA z-Scores compared to the expression distribution of all samples  (Agilent microarray).",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2012_mrna_median_all_sample_Zscores",
+      "studyId": "blca_mskcc_solit_2012"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "Mutation status of AKT1, AKT3, BRAF, CDKN2A, FGFR3, KRAS, PIK3CA, PIK3R1, PTEN, RB1, TP53, and TSC1 in 97 samples.",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "blca_mskcc_solit_2012_mutations",
+    "studyId": "blca_mskcc_solit_2012"
+  }
+}

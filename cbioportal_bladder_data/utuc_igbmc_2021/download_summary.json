@@ -1,0 +1,11 @@
+{
+  "study_id": "utuc_igbmc_2021",
+  "status": "completed",
+  "mutations": 3140,
+  "clinical_records": 30,
+  "files": {
+    "mutations": "cbioportal_bladder_data/utuc_igbmc_2021/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/utuc_igbmc_2021/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/utuc_igbmc_2021/study_info.json"
+  }
+}

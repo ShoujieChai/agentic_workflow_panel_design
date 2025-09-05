@@ -1,0 +1,273 @@
+{
+  "total_studies": 24,
+  "successful": 24,
+  "failed": 0,
+  "total_mutations": 517588,
+  "total_clinical_records": 109420,
+  "studies": [
+    {
+      "study_id": "paired_bladder_2022",
+      "status": "completed",
+      "mutations": 23463,
+      "clinical_records": 11212,
+      "files": {
+        "mutations": "cbioportal_bladder_data/paired_bladder_2022/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/paired_bladder_2022/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/paired_bladder_2022/study_info.json"
+      }
+    },
+    {
+      "study_id": "bladder_msk_2023",
+      "status": "completed",
+      "mutations": 6954,
+      "clinical_records": 2901,
+      "files": {
+        "mutations": "cbioportal_bladder_data/bladder_msk_2023/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/bladder_msk_2023/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/bladder_msk_2023/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_msk_tcga_2020",
+      "status": "completed",
+      "mutations": 85921,
+      "clinical_records": 7046,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_msk_tcga_2020/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_msk_tcga_2020/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_msk_tcga_2020/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_tcga_gdc",
+      "status": "completed",
+      "mutations": 84467,
+      "clinical_records": 12346,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_tcga_gdc/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_tcga_gdc/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_tcga_gdc/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_tcga",
+      "status": "completed",
+      "mutations": 28268,
+      "clinical_records": 20700,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_tcga/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_tcga/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_tcga/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_tcga_pub_2017",
+      "status": "completed",
+      "mutations": 96590,
+      "clinical_records": 21466,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_tcga_pub_2017/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_tcga_pub_2017/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_tcga_pub_2017/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_tcga_pan_can_atlas_2018",
+      "status": "completed",
+      "mutations": 99709,
+      "clinical_records": 15904,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_tcga_pan_can_atlas_2018/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_msk_2025",
+      "status": "completed",
+      "mutations": 2340,
+      "clinical_records": 2210,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_msk_2025/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_msk_2025/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_msk_2025/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_bcan_hcrn_2022",
+      "status": "completed",
+      "mutations": 5022,
+      "clinical_records": 6091,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_bcan_hcrn_2022/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_bcan_hcrn_2022/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_bcan_hcrn_2022/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_msk_2024",
+      "status": "completed",
+      "mutations": 3780,
+      "clinical_records": 184,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_msk_2024/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_msk_2024/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_msk_2024/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_tcga_pub",
+      "status": "completed",
+      "mutations": 29012,
+      "clinical_records": 2488,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_tcga_pub/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_tcga_pub/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_tcga_pub/study_info.json"
+      }
+    },
+    {
+      "study_id": "bladder_columbia_msk_2018",
+      "status": "completed",
+      "mutations": 2901,
+      "clinical_records": 196,
+      "files": {
+        "mutations": "cbioportal_bladder_data/bladder_columbia_msk_2018/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/bladder_columbia_msk_2018/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/bladder_columbia_msk_2018/study_info.json"
+      }
+    },
+    {
+      "study_id": "utuc_msk_2019",
+      "status": "completed",
+      "mutations": 2159,
+      "clinical_records": 592,
+      "files": {
+        "mutations": "cbioportal_bladder_data/utuc_msk_2019/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/utuc_msk_2019/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/utuc_msk_2019/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_mskcc_solit_2014",
+      "status": "completed",
+      "mutations": 1174,
+      "clinical_records": 1577,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_mskcc_solit_2014/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_mskcc_solit_2014/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_mskcc_solit_2014/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_nmibc_2017",
+      "status": "completed",
+      "mutations": 1595,
+      "clinical_records": 730,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_nmibc_2017/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_nmibc_2017/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_nmibc_2017/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_bgi",
+      "status": "completed",
+      "mutations": 8165,
+      "clinical_records": 396,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_bgi/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_bgi/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_bgi/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_mskcc_solit_2012",
+      "status": "completed",
+      "mutations": 100,
+      "clinical_records": 409,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_mskcc_solit_2012/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_mskcc_solit_2012/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_mskcc_solit_2012/study_info.json"
+      }
+    },
+    {
+      "study_id": "utuc_mskcc_2015",
+      "status": "completed",
+      "mutations": 1109,
+      "clinical_records": 1929,
+      "files": {
+        "mutations": "cbioportal_bladder_data/utuc_mskcc_2015/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/utuc_mskcc_2015/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/utuc_mskcc_2015/study_info.json"
+      }
+    },
+    {
+      "study_id": "utuc_pdx_msk_2019",
+      "status": "completed",
+      "mutations": 1869,
+      "clinical_records": 203,
+      "files": {
+        "mutations": "cbioportal_bladder_data/utuc_pdx_msk_2019/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/utuc_pdx_msk_2019/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/utuc_pdx_msk_2019/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_cornell_2016",
+      "status": "completed",
+      "mutations": 13382,
+      "clinical_records": 192,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_cornell_2016/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_cornell_2016/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_cornell_2016/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_dfarber_mskcc_2014",
+      "status": "completed",
+      "mutations": 11916,
+      "clinical_records": 150,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_dfarber_mskcc_2014/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_dfarber_mskcc_2014/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_dfarber_mskcc_2014/study_info.json"
+      }
+    },
+    {
+      "study_id": "utuc_cornell_baylor_mdacc_2019",
+      "status": "completed",
+      "mutations": 4107,
+      "clinical_records": 235,
+      "files": {
+        "mutations": "cbioportal_bladder_data/utuc_cornell_baylor_mdacc_2019/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/utuc_cornell_baylor_mdacc_2019/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/utuc_cornell_baylor_mdacc_2019/study_info.json"
+      }
+    },
+    {
+      "study_id": "blca_plasmacytoid_mskcc_2016",
+      "status": "completed",
+      "mutations": 445,
+      "clinical_records": 233,
+      "files": {
+        "mutations": "cbioportal_bladder_data/blca_plasmacytoid_mskcc_2016/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/blca_plasmacytoid_mskcc_2016/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/blca_plasmacytoid_mskcc_2016/study_info.json"
+      }
+    },
+    {
+      "study_id": "utuc_igbmc_2021",
+      "status": "completed",
+      "mutations": 3140,
+      "clinical_records": 30,
+      "files": {
+        "mutations": "cbioportal_bladder_data/utuc_igbmc_2021/mutations.csv",
+        "clinical_data": "cbioportal_bladder_data/utuc_igbmc_2021/clinical_data.csv",
+        "study_info": "cbioportal_bladder_data/utuc_igbmc_2021/study_info.json"
+      }
+    }
+  ]
+}

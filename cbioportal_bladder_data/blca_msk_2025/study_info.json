@@ -1,0 +1,45 @@
+{
+  "study_id": "blca_msk_2025",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "DISCRETE",
+      "name": "Putative copy-number alterations from GISTIC",
+      "description": "Putative copy-number from GISTIC 2.0. Values: -2 = homozygous deletion; -1 = hemizygous deletion; 0 = neutral / no change; 1 = gain; 2 = high level amplification.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_msk_2025_cna",
+      "studyId": "blca_msk_2025"
+    },
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "Mutations data from targeting sequencing of 308 BLCA tumor/normal pairs.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_msk_2025_mutations",
+      "studyId": "blca_msk_2025"
+    },
+    {
+      "molecularAlterationType": "STRUCTURAL_VARIANT",
+      "datatype": "SV",
+      "name": "Structural variants",
+      "description": "Structural Variant Data.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_msk_2025_structural_variants",
+      "studyId": "blca_msk_2025"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "Mutations data from targeting sequencing of 308 BLCA tumor/normal pairs.",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "blca_msk_2025_mutations",
+    "studyId": "blca_msk_2025"
+  }
+}

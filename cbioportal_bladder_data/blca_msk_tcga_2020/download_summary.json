@@ -1,0 +1,11 @@
+{
+  "study_id": "blca_msk_tcga_2020",
+  "status": "completed",
+  "mutations": 85921,
+  "clinical_records": 7046,
+  "files": {
+    "mutations": "cbioportal_bladder_data/blca_msk_tcga_2020/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/blca_msk_tcga_2020/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/blca_msk_tcga_2020/study_info.json"
+  }
+}

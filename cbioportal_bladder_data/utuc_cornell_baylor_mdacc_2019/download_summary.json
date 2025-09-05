@@ -1,0 +1,11 @@
+{
+  "study_id": "utuc_cornell_baylor_mdacc_2019",
+  "status": "completed",
+  "mutations": 4107,
+  "clinical_records": 235,
+  "files": {
+    "mutations": "cbioportal_bladder_data/utuc_cornell_baylor_mdacc_2019/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/utuc_cornell_baylor_mdacc_2019/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/utuc_cornell_baylor_mdacc_2019/study_info.json"
+  }
+}

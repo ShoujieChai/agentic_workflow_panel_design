@@ -1,0 +1,11 @@
+{
+  "study_id": "blca_nmibc_2017",
+  "status": "completed",
+  "mutations": 1595,
+  "clinical_records": 730,
+  "files": {
+    "mutations": "cbioportal_bladder_data/blca_nmibc_2017/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/blca_nmibc_2017/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/blca_nmibc_2017/study_info.json"
+  }
+}

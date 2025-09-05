@@ -1,0 +1,25 @@
+{
+  "study_id": "utuc_igbmc_2021",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "List of somatic mutations identified by whole exome sequencing in 30 upper-tract urothelial carcinoma patients.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "utuc_igbmc_2021_mutations",
+      "studyId": "utuc_igbmc_2021"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "List of somatic mutations identified by whole exome sequencing in 30 upper-tract urothelial carcinoma patients.",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "utuc_igbmc_2021_mutations",
+    "studyId": "utuc_igbmc_2021"
+  }
+}

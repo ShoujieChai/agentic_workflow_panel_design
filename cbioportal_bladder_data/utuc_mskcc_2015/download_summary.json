@@ -1,0 +1,11 @@
+{
+  "study_id": "utuc_mskcc_2015",
+  "status": "completed",
+  "mutations": 1109,
+  "clinical_records": 1929,
+  "files": {
+    "mutations": "cbioportal_bladder_data/utuc_mskcc_2015/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/utuc_mskcc_2015/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/utuc_mskcc_2015/study_info.json"
+  }
+}

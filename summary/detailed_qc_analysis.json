@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "report_generated": "2025-08-20",
+    "data_source": "cBioPortal",
+    "analysis_scope": "24 Bladder/Urothelial Cancer Studies",
+    "total_studies": 24,
+    "successful_downloads": 24,
+    "failed_downloads": 0
+  },
+  "overall_statistics": {
+    "total_mutations": 517588,
+    "unique_mutations": 277020,
+    "duplicate_rate": 0.465,
+    "total_patients": 3042,
+    "total_samples": 3712,
+    "total_clinical_records": 109420
+  },
+  "top_genes": [
+    {"gene": "TP53", "mutations": 3158},
+    {"gene": "TERT", "mutations": 2412},
+    {"gene": "KMT2D", "mutations": 2306},
+    {"gene": "KDM6A", "mutations": 1982},
+    {"gene": "ARID1A", "mutations": 1968},
+    {"gene": "FGFR3", "mutations": 1777},
+    {"gene": "TTN", "mutations": 1737},
+    {"gene": "PIK3CA", "mutations": 1330},
+    {"gene": "KMT2C", "mutations": 1283},
+    {"gene": "RB1", "mutations": 1017}
+  ],
+  "mutation_types": {
+    "Missense_Mutation": 432846,
+    "Nonsense_Mutation": 44838,
+    "Frame_Shift_Del": 10781,
+    "Splice_Site": 10297,
+    "Splice_Region": 6594,
+    "Frame_Shift_Ins": 5218,
+    "In_Frame_Del": 2771,
+    "5'Flank": 2312,
+    "Nonstop_Mutation": 732,
+    "Translation_Start_Site": 648,
+    "In_Frame_Ins": 550,
+    "Targeted_Region": 1
+  },
+  "chromosome_distribution": {
+    "Chr_1": 54879,
+    "Chr_2": 36655,
+    "Chr_3": 33386,
+    "Chr_4": 22342,
+    "Chr_5": 25663,
+    "Chr_6": 26872,
+    "Chr_7": 24454,
+    "Chr_8": 16542,
+    "Chr_9": 18846,
+    "Chr_10": 18235,
+    "Chr_11": 28758,
+    "Chr_12": 30108,
+    "Chr_13": 11156,
+    "Chr_14": 15048,
+    "Chr_15": 15707,
+    "Chr_16": 20188,
+    "Chr_17": 31805,
+    "Chr_18": 7463,
+    "Chr_19": 33888,
+    "Chr_20": 12885,
+    "Chr_21": 5238,
+    "Chr_22": 9233,
+    "Chr_23": 17960,
+    "Chr_24": 277
+  },
+  "study_details": [
+    {
+      "study_id": "blca_tcga_pan_can_atlas_2018",
+      "mutations": 99709,
+      "patients": 409,
+      "samples": 409,
+      "clinical_records": 15904,
+      "mutations_per_patient": 243.8,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "TP53", "MUC16"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Region"]
+    },
+    {
+      "study_id": "blca_tcga_pub_2017",
+      "mutations": 96590,
+      "patients": 412,
+      "samples": 412,
+      "clinical_records": 21466,
+      "mutations_per_patient": 234.4,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "TP53", "MUC16"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Site"]
+    },
+    {
+      "study_id": "blca_msk_tcga_2020",
+      "mutations": 85921,
+      "patients": 472,
+      "samples": 472,
+      "clinical_records": 7046,
+      "mutations_per_patient": 182.0,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "TP53", "KMT2D"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Region"]
+    },
+    {
+      "study_id": "blca_tcga_gdc",
+      "mutations": 84467,
+      "patients": 407,
+      "samples": 408,
+      "clinical_records": 12346,
+      "mutations_per_patient": 207.5,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "TP53", "MUC16"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Site"]
+    },
+    {
+      "study_id": "blca_tcga_pub",
+      "mutations": 29012,
+      "patients": 130,
+      "samples": 130,
+      "clinical_records": 2488,
+      "mutations_per_patient": 223.2,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "TP53", "MUC16"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Site"]
+    },
+    {
+      "study_id": "blca_tcga",
+      "mutations": 28268,
+      "patients": 130,
+      "samples": 130,
+      "clinical_records": 20700,
+      "mutations_per_patient": 217.4,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "TP53", "MUC16"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Site"]
+    },
+    {
+      "study_id": "paired_bladder_2022",
+      "mutations": 23463,
+      "patients": 1217,
+      "samples": 1621,
+      "clinical_records": 11212,
+      "mutations_per_patient": 19.3,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TERT", "TP53", "KMT2D"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_cornell_2016",
+      "mutations": 13382,
+      "patients": 32,
+      "samples": 72,
+      "clinical_records": 192,
+      "mutations_per_patient": 418.2,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TP53", "CACNB2", "TTN"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Splice_Site"]
+    },
+    {
+      "study_id": "blca_dfarber_mskcc_2014",
+      "mutations": 11916,
+      "patients": 50,
+      "samples": 50,
+      "clinical_records": 150,
+      "mutations_per_patient": 238.3,
+      "duplicate_rate": 0.0,
+      "top_genes": ["ERBB4", "ERBB3", "TTN"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_bgi",
+      "mutations": 8165,
+      "patients": 99,
+      "samples": 99,
+      "clinical_records": 396,
+      "mutations_per_patient": 82.5,
+      "duplicate_rate": 0.0,
+      "top_genes": ["KDM6A", "TP53", "PIK3CA"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "bladder_msk_2023",
+      "mutations": 6954,
+      "patients": 397,
+      "samples": 512,
+      "clinical_records": 2901,
+      "mutations_per_patient": 17.5,
+      "duplicate_rate": 0.0,
+      "top_genes": ["FGFR3", "TERT", "KDM6A"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_bcan_hcrn_2022",
+      "mutations": 5022,
+      "patients": 192,
+      "samples": 192,
+      "clinical_records": 6091,
+      "mutations_per_patient": 26.2,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TP53", "KMT2D", "ARID1A"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "utuc_cornell_baylor_mdacc_2019",
+      "mutations": 4107,
+      "patients": 37,
+      "samples": 37,
+      "clinical_records": 235,
+      "mutations_per_patient": 111.0,
+      "duplicate_rate": 0.0,
+      "top_genes": ["KMT2D", "TP53", "FGFR3"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_msk_2024",
+      "mutations": 3780,
+      "patients": 184,
+      "samples": 184,
+      "clinical_records": 184,
+      "mutations_per_patient": 20.5,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TERT", "TP53", "KMT2D"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "utuc_igbmc_2021",
+      "mutations": 3140,
+      "patients": 30,
+      "samples": 30,
+      "clinical_records": 30,
+      "mutations_per_patient": 104.7,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TTN", "KMT2D", "FGFR3"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "bladder_columbia_msk_2018",
+      "mutations": 2901,
+      "patients": 22,
+      "samples": 130,
+      "clinical_records": 196,
+      "mutations_per_patient": 131.9,
+      "duplicate_rate": 0.0,
+      "top_genes": ["KDM6A", "TERT", "KMT2D"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_msk_2025",
+      "mutations": 2340,
+      "patients": 194,
+      "samples": 288,
+      "clinical_records": 2210,
+      "mutations_per_patient": 12.1,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TP53", "TERT", "ARID1A"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "5'Flank"]
+    },
+    {
+      "study_id": "utuc_msk_2019",
+      "mutations": 2159,
+      "patients": 115,
+      "samples": 115,
+      "clinical_records": 592,
+      "mutations_per_patient": 18.8,
+      "duplicate_rate": 0.0,
+      "top_genes": ["KMT2D", "FGFR3", "KDM6A"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "utuc_pdx_msk_2019",
+      "mutations": 1869,
+      "patients": 32,
+      "samples": 74,
+      "clinical_records": 203,
+      "mutations_per_patient": 58.4,
+      "duplicate_rate": 0.0,
+      "top_genes": ["KMT2D", "ARID1A", "FGFR3"],
+      "top_mutation_types": ["Missense_Mutation", "Frame_Shift_Del", "Nonsense_Mutation"]
+    },
+    {
+      "study_id": "blca_nmibc_2017",
+      "mutations": 1595,
+      "patients": 103,
+      "samples": 103,
+      "clinical_records": 730,
+      "mutations_per_patient": 15.5,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TERT", "KDM6A", "FGFR3"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_mskcc_solit_2014",
+      "mutations": 1174,
+      "patients": 109,
+      "samples": 109,
+      "clinical_records": 1577,
+      "mutations_per_patient": 10.8,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TP53", "KMT2D", "KDM6A"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "utuc_mskcc_2015",
+      "mutations": 1109,
+      "patients": 82,
+      "samples": 84,
+      "clinical_records": 1929,
+      "mutations_per_patient": 13.5,
+      "duplicate_rate": 0.0,
+      "top_genes": ["KMT2D", "FGFR3", "KMT2C"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_plasmacytoid_mskcc_2016",
+      "mutations": 445,
+      "patients": 31,
+      "samples": 34,
+      "clinical_records": 233,
+      "mutations_per_patient": 14.4,
+      "duplicate_rate": 0.0,
+      "top_genes": ["CDH1", "TP53", "TERT"],
+      "top_mutation_types": ["Missense_Mutation", "Nonsense_Mutation", "Frame_Shift_Del"]
+    },
+    {
+      "study_id": "blca_mskcc_solit_2012",
+      "mutations": 100,
+      "patients": 63,
+      "samples": 63,
+      "clinical_records": 409,
+      "mutations_per_patient": 1.6,
+      "duplicate_rate": 0.0,
+      "top_genes": ["TP53", "PIK3CA", "RB1"],
+      "top_mutation_types": ["Missense_Mutation", "Frame_Shift_Del", "Nonsense_Mutation"]
+    }
+  ],
+  "data_quality_assessment": {
+    "strengths": [
+      "No technical duplicates within individual studies",
+      "100% successful download rate",
+      "Clean clinical data with no duplicates",
+      "Consistent mutation type distributions across studies",
+      "Top genes match known bladder cancer drivers",
+      "Comprehensive coverage across multiple study types"
+    ],
+    "considerations": [
+      "46.5% cross-study duplicates due to overlapping TCGA studies",
+      "Variable clinical data richness across studies",
+      "Wide study size variation (30-1244 patients)",
+      "265-fold mutation burden variation across studies"
+    ]
+  },
+  "filtering_recommendations": {
+    "include_mutation_types": [
+      "Missense_Mutation",
+      "Nonsense_Mutation",
+      "Frame_Shift_Del",
+      "Frame_Shift_Ins",
+      "Splice_Site",
+      "Nonstop_Mutation"
+    ],
+    "consider_excluding": [
+      "5'Flank",
+      "Splice_Region"
+    ],
+    "recurrence_threshold": 2,
+    "priority_genes": [
+      "TP53", "TERT", "KMT2D", "KDM6A", "ARID1A", 
+      "FGFR3", "PIK3CA", "RB1", "KMT2C", "TTN"
+    ]
+  },
+  "files_generated": {
+    "primary_data": "cbioportal_bladder_data/",
+    "summary_reports": [
+      "COMPREHENSIVE_QC_SUMMARY_REPORT.md",
+      "detailed_qc_analysis.json",
+      "qc_summary_report.json"
+    ],
+    "logs": [
+      "cbioportal_download.log"
+    ]
+  }
+}

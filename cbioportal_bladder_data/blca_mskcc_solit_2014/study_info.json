@@ -1,0 +1,45 @@
+{
+  "study_id": "blca_mskcc_solit_2014",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "DISCRETE",
+      "name": "Putative copy-number alterations (MSK-IMPACT)",
+      "description": "Putative copy-number calls derived from IMPACT data. Values: -2 = homozygous deletion; -1 = hemizygous deletion; 0 = neutral / no change; 1 = gain; 2 = high level amplification.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2014_cna",
+      "studyId": "blca_mskcc_solit_2014"
+    },
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "LOG2-VALUE",
+      "name": "Log2 copy-number values",
+      "description": "Log2 copy-number values for each gene.",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2014_log2CNA",
+      "studyId": "blca_mskcc_solit_2014"
+    },
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "Mutation status from targeted sequencing (IMPACT assay).",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_mskcc_solit_2014_mutations",
+      "studyId": "blca_mskcc_solit_2014"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "Mutation status from targeted sequencing (IMPACT assay).",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "blca_mskcc_solit_2014_mutations",
+    "studyId": "blca_mskcc_solit_2014"
+  }
+}

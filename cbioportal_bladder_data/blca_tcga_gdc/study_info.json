@@ -1,0 +1,95 @@
+{
+  "study_id": "blca_tcga_gdc",
+  "molecular_profiles": [
+    {
+      "molecularAlterationType": "COPY_NUMBER_ALTERATION",
+      "datatype": "DISCRETE",
+      "name": "Putative copy-number alterations from GISTIC",
+      "description": "Putative copy-number from GISTIC 2.0. Values: -2 = homozygous deletion; -1 = hemizygous deletion; 0 = neutral / no change; 1 = gain; 2 = high level amplification.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_cna",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MUTATION_EXTENDED",
+      "datatype": "MAF",
+      "name": "Mutations",
+      "description": "Mutation data from whole exome sequencing.",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_mutations",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "CONTINUOUS",
+      "name": "mRNA expression (TPM)",
+      "description": "mRNA expression from capture (RNA Seq TPM)",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_mrna_seq_tpm",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "Z-SCORE",
+      "name": "mRNA expression tpm Zscores",
+      "description": "mRNA expression from capture (RNA Seq TPM) zscores",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_mrna_seq_tpm_Zscores",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "CONTINUOUS",
+      "name": "mRNA expression (FPKM)",
+      "description": "mRNA expression from capture (RNA Seq FPKM)",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_mrna_seq_fpkm",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "Z-SCORE",
+      "name": "mRNA expression fpkm Zscores",
+      "description": "mRNA expression from capture (RNA Seq FPKM) zscores",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_mrna_seq_fpkm_Zscores",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "CONTINUOUS",
+      "name": "mRNA expression",
+      "description": "Expression levels",
+      "showProfileInAnalysisTab": false,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_rna_seq_mrna",
+      "studyId": "blca_tcga_gdc"
+    },
+    {
+      "molecularAlterationType": "MRNA_EXPRESSION",
+      "datatype": "Z-SCORE",
+      "name": "mRNA expression Zscores",
+      "description": "mRNA expression from capture read count zscores",
+      "showProfileInAnalysisTab": true,
+      "patientLevel": false,
+      "molecularProfileId": "blca_tcga_gdc_mrna_seq_read_counts_Zscores",
+      "studyId": "blca_tcga_gdc"
+    }
+  ],
+  "mutation_profile": {
+    "molecularAlterationType": "MUTATION_EXTENDED",
+    "datatype": "MAF",
+    "name": "Mutations",
+    "description": "Mutation data from whole exome sequencing.",
+    "showProfileInAnalysisTab": true,
+    "patientLevel": false,
+    "molecularProfileId": "blca_tcga_gdc_mutations",
+    "studyId": "blca_tcga_gdc"
+  }
+}

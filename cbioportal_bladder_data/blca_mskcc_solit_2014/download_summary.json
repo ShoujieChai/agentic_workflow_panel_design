@@ -1,0 +1,11 @@
+{
+  "study_id": "blca_mskcc_solit_2014",
+  "status": "completed",
+  "mutations": 1174,
+  "clinical_records": 1577,
+  "files": {
+    "mutations": "cbioportal_bladder_data/blca_mskcc_solit_2014/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/blca_mskcc_solit_2014/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/blca_mskcc_solit_2014/study_info.json"
+  }
+}

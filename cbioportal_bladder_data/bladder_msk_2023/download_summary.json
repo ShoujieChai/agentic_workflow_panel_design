@@ -1,0 +1,11 @@
+{
+  "study_id": "bladder_msk_2023",
+  "status": "completed",
+  "mutations": 6954,
+  "clinical_records": 2901,
+  "files": {
+    "mutations": "cbioportal_bladder_data/bladder_msk_2023/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/bladder_msk_2023/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/bladder_msk_2023/study_info.json"
+  }
+}

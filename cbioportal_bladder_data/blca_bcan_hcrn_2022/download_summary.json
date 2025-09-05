@@ -1,0 +1,11 @@
+{
+  "study_id": "blca_bcan_hcrn_2022",
+  "status": "completed",
+  "mutations": 5022,
+  "clinical_records": 6091,
+  "files": {
+    "mutations": "cbioportal_bladder_data/blca_bcan_hcrn_2022/mutations.csv",
+    "clinical_data": "cbioportal_bladder_data/blca_bcan_hcrn_2022/clinical_data.csv",
+    "study_info": "cbioportal_bladder_data/blca_bcan_hcrn_2022/study_info.json"
+  }
+}
