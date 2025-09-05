@@ -63,11 +63,18 @@ This case study demonstrates several breakthrough achievements:
 ## Data Overview
 
 ### Bladder Cancer Cohort Analysis
-- **24 bladder cancer cohorts** from cBioPortal
-- **5,364 total patients** across all studies
+- **5 representative bladder cancer cohorts** from cBioPortal (selected for GitHub compatibility)
+- **~1,200 patients** across selected studies
 - **18,139 unique genes** with mutation data
-- **517,588 total mutations** analyzed
+- **~120,000 mutations** analyzed in selected cohorts
 - **213 clinical attributes** harmonized
+
+**Selected Cohorts:**
+- `blca_tcga` - Main TCGA dataset (11MB)
+- `bladder_msk_2023` - Recent MSK data (2.7MB)  
+- `blca_tcga_pan_can_atlas_2018` - Pan-cancer atlas (41MB)
+- `blca_cornell_2016` - Academic institution data (5.1MB)
+- `utuc_msk_2019` - Upper tract urothelial carcinoma (820KB)
 
 ### Data Quality
 - ✅ **Clinical Data**: Consistent format across all 24 cohorts
@@ -79,9 +86,12 @@ This case study demonstrates several breakthrough achievements:
 ```
 panel_design/
 ├── cbioportal_bladder_data/          # Raw and processed data
-│   ├── master_clinical_data.csv      # Combined clinical data (5,364 patients)
-│   ├── master_mutations.csv          # Combined mutation data (517,588 mutations)
-│   └── [24 cohort directories]/      # Individual study data
+│   ├── blca_tcga/                    # Main TCGA dataset (11MB)
+│   ├── bladder_msk_2023/             # Recent MSK data (2.7MB)
+│   ├── blca_tcga_pan_can_atlas_2018/ # Pan-cancer atlas (41MB)
+│   ├── blca_cornell_2016/            # Academic institution data (5.1MB)
+│   ├── utuc_msk_2019/                # Upper tract urothelial carcinoma (820KB)
+│   └── [19 additional cohorts]/      # Additional data (excluded from GitHub)
 ├── scripts/                          # Analysis scripts
 │   ├── cbioportal_downloader.py      # Data download automation
 │   ├── combine_cohorts.py            # Clinical data combination
@@ -89,7 +99,7 @@ panel_design/
 ├── summary/                          # Analysis reports
 │   ├── COHORT_COMBINATION_SUMMARY.md # Data combination results
 │   └── detailed_qc_analysis.json     # Quality control metrics
-└── panel_design_workflow.md          # Workflow documentation
+└── README.md                         # Project documentation
 ```
 
 ## Impact for Precision Medicine
